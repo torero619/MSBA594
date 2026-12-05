@@ -1,169 +1,213 @@
 # MSBA594
-About this course
+
+## About This Course
+
 - Individual work done in groups
-- **Schedule: W 4-6:50PM**
+- **Schedule:** Wednesdays, 4:00–6:50 PM
+- **Total:** 700 pts
 
-```diff
-! MSBA 594 = 700pts 
-```
+### Sprint Points Breakdown
 
-Sprint Points Breakdown
+| Item                       | Points |
+| -------------------------- | -----: |
+| Deliverable                |    +60 |
+| Attempt Stretch Goal 1     |    +10 |
+| Successful Stretch Goal 1  |    +10 |
+| Attempt Stretch Goal 2     |    +10 |
+| Successful Stretch Goal 2  |    +10 |
 
-- Deliverable = +60pts
-- Attempt Stretch Goal1 = +10pts
-- Successful Stretch Goal1 = +10pts
-- Attempt Stretch Goal2 = +10pts
-- Successful Stretch Goal2 = +10pts
+> **Note:** The stretch goals listed under each sprint are only examples. You are not limited to them.
 
+### Sprint Overview
 
-## Sprint 1 (28 JAN - 10 FEB)
+| Sprint | Dates              | Datasets                                  |
+| ------ | ------------------ | ----------------------------------------- |
+| [1](#sprint-1)  | 28 JAN – 10 FEB    | MSBA594 database                          |
+| [2](#sprint-2)  | 11 FEB – 24 FEB    | Synthea database                          |
+| [3](#sprint-3)  | 25 FEB – 10 MAR    | Synthea SQL database                      |
+| [4](#sprint-4)  | 11 MAR – 24 MAR    | Synthea SQL database, self-discovered dataset |
+| [5](#sprint-5)  | 25 MAR – 14 APR    | SQL database, self-discovered dataset     |
+| [6](#sprint-6)  | 15 APR – 28 APR    | SQL database, self-discovered dataset     |
+| [7](#sprint-7)  | 29 APR – 06 MAY    | SQL database, self-discovered dataset     |
+| [Final](#final-sprint) | TBD         | N/A                                       |
 
-### Datasets
+---
+
+## Sprint 1
+
+**Dates:** 28 JAN – 10 FEB
+
+**Datasets**
 - Database: MSBA594
 
-### Basic Deliverables
+**Basic Deliverables**
 1. Copy Demo
 2. ETL HRSA Data
 3. Create Calculated Column
-4. (1) Data Visualization
+4. 1 Data Visualization
 5. Support with Literature
-6. Intro Survey + Canvas Picture (30pts)
+6. Intro Survey + Canvas Picture (30 pts)
 
-### Stretch Goals (you are not limited to these, these are only examples)
-- none
+**Stretch Goals**
+- None
 
+---
 
-## Sprint 2 (11 FEB - 24 FEB)
+## Sprint 2
 
-### Datasets
+**Dates:** 11 FEB – 24 FEB
+
+**Datasets**
 - Database: Synthea
 
-### Basic Deliverables
+**Basic Deliverables**
 1. ETL Synthea Data (your own subset of patient data)
 2. Create Calculated Metric
 3. Descriptive Stats
-4. (1) Meaningful Data Visualization
+4. 1 Meaningful Data Visualization
 5. Support your insights with Literature (3 articles with MeSH terms)
 
-### Stretch Goals (you are not limited to these, these are only examples)
+**Stretch Goals (examples)**
 - Pivot Table
 - Power Query
-- PowerBI/Tableau
+- Power BI / Tableau
 - Jamovi
 
-## Sprint 3 (25 FEB - 10 MAR)
+---
 
-### Datasets
+## Sprint 3
+
+**Dates:** 25 FEB – 10 MAR
+
+**Datasets**
 - SQL Database: Synthea
 
-### Basic Deliverables
+**Basic Deliverables**
 1. ETL Synthea Data (your own subset of patient data)
 2. Create Calculated Metric
 3. Descriptive Stats
 4. Population Comparisons
-5. (3) Meaningful Data Visualization
+5. 3 Meaningful Data Visualizations
 6. Support your insights with Literature
 
-### Stretch Goals (you are not limited to these, these are only examples)
-- define (2) of your own and provide explanation in submission
+**Stretch Goals**
+- Define 2 of your own and explain them in your submission
 
-## Sprint 4 (11 MAR - 24 MAR)
+---
 
-### Datasets
+## Sprint 4
+
+**Dates:** 11 MAR – 24 MAR
+
+**Datasets**
 - SQL Database: Synthea
-- Self discovered dataset
+- Self-discovered dataset
 
-### Basic Deliverables
-
-1. Slide containing explanation of logic for query that generates dataset
+**Basic Deliverables**
+1. Slide explaining the logic of the query that generates your dataset
 2. SQL file
 3. Descriptive Stats
 4. Population Comparisons
-5. (2) Meaningful Data Visualization
+5. 2 Meaningful Data Visualizations
 6. Support your insights with Literature
 7. Suggest further avenues for research/analysis
 
-### Stretch Goals (you are not limited to these, these are only examples)
+**Stretch Goals (examples)**
 
-- Must be different than previous Sprints' stretch goals
-- define (2) of your own and provide explanation in submission
-- Produce a ratio, explain your inclusion, exclusion criteria
+*Must be different from previous sprints' stretch goals.*
+- Define 2 of your own and explain them in your submission
+- Produce a ratio; explain your inclusion and exclusion criteria
 - Use a new SQL technique
 
+---
 
-## Sprint 5 (25 MAR - 14 APR)
-### SPRING BREAK (30 MAR - 06 APR)
+## Sprint 5
 
-### Datasets
+**Dates:** 25 MAR – 14 APR
+
+> 🏖️ **Spring Break:** 30 MAR – 06 APR
+
+**Datasets**
 - SQL Database
-- Self discovered dataset
+- Self-discovered dataset
 
-### Basic Deliverables
-
-1. Slide containing explanation of calculation/encoding your manipulated data (SQL if used)
+**Basic Deliverables**
+1. Slide explaining the calculation/encoding of your manipulated data (include SQL if used)
 2. Descriptive Stats
 3. Population Comparisons
-4. (2) Meaningful Data Visualization
+4. 2 Meaningful Data Visualizations
 5. Support your insights with Literature
 6. Be prepared for Demo
 
-### Stretch Goals (you are not limited to these, these are only examples)
-- *Must be different than previous Sprints' stretch goals
-- define (2) of your own and provide explanation in submission
-- Produce a ratio, explain your inclusion, exclusion criteria
+**Stretch Goals (examples)**
+
+*Must be different from previous sprints' stretch goals.*
+- Define 2 of your own and explain them in your submission
+- Produce a ratio; explain your inclusion and exclusion criteria
 - Use a new SQL technique
 - Connect Python with SQL
 
-## Sprint 6 (15 APR - 28 APR)
+---
 
-### Datasets
+## Sprint 6
+
+**Dates:** 15 APR – 28 APR
+
+**Datasets**
 - SQL Database
-- Self discovered dataset
+- Self-discovered dataset
 
-### Basic Deliverables
-
-1. Slide containing SQL query including explanation of calculation/encoding your manipulated data
+**Basic Deliverables**
+1. Slide containing your SQL query, with an explanation of the calculation/encoding of your manipulated data
 2. Descriptive Stats
 3. Population Comparisons
-4. (2) Meaningful Data Visualization
+4. 2 Meaningful Data Visualizations
 5. Support your insights with Literature
 6. Be prepared for Demo
 
-### Stretch Goals (you are not limited to these, these are only examples)
-- *Must be different than previous Sprints' stretch goals
-- define (2) of your own and provide explanation in submission
-- Produce a ratio, explain your inclusion, exclusion criteria
+**Stretch Goals (examples)**
+
+*Must be different from previous sprints' stretch goals.*
+- Define 2 of your own and explain them in your submission
+- Produce a ratio; explain your inclusion and exclusion criteria
 - Use a new SQL technique
 
-## Sprint 7 (29 APR - 06 MAY)
+---
 
-### Datasets
+## Sprint 7
+
+**Dates:** 29 APR – 06 MAY
+
+**Datasets**
 - SQL Database
-- Self discovered dataset
+- Self-discovered dataset
 
-### Basic Deliverables
-
-1. Slide containing SQL query including explanation of calculation/encoding your manipulated data
+**Basic Deliverables**
+1. Slide containing your SQL query, with an explanation of the calculation/encoding of your manipulated data
 2. Descriptive Stats
 3. Population Comparisons
-4. (2) Meaningful Data Visualization
+4. 2 Meaningful Data Visualizations
 5. Support your insights with Literature
 6. Be prepared for Demo
 
-### Stretch Goals (you are not limited to these, these are only examples)
-- Must be different than previous Sprints' stretch goals
-- define (2) of your own and provide explanation in submission
-- Produce a ratio, explain your inclusion, exclusion criteria
+**Stretch Goals (examples)**
+
+*Must be different from previous sprints' stretch goals.*
+- Define 2 of your own and explain them in your submission
+- Produce a ratio; explain your inclusion and exclusion criteria
 - Use a new SQL technique
 
+---
 
-## Sprint ? (???)
+## Final Sprint
 
-### Datasets
+**Dates:** TBD
+
+**Datasets**
 - N/A
 
-### Basic Deliverables
-- Power Point Presentation (lessons learned, key techniques you picked up in your stretch goals)
+**Basic Deliverables**
+- PowerPoint presentation covering lessons learned and the key techniques you picked up from your stretch goals
 
-### Stretch Goals (you are not limited to these, these are only examples)
+**Stretch Goals**
 - N/A
